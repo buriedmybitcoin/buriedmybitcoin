@@ -26,7 +26,7 @@
 ├── user       : buriedmybitcoin
 ├── interests  : crypto / blockchain
 ├── focus      : technology / privacy
-├── location   : undisclosed
+├── location   : russia
 └── status     : offline
 ```
 
