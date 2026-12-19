@@ -1,43 +1,95 @@
-# buriedmybitcoin
+\<!--
+&#x20;   buriedmybitcoin // profile
+&#x20;   status: untraceable
+\-->
 
-<div align="center">
+\<div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=435&lines=somewhere+between+blocks.;lost+in+cold+storage.;not+your+keys%2C+not+your+coins." />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171027,100:050505&height=190&section=header&text=buriedmybitcoin&fontSize=42&fontColor=c4a5ff&fontAlignY=42&animation=fadeIn&fontAlign=50](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:171027,100:050505\&height=190\&section=header\&text=buriedmybitcoin\&fontSize=42\&fontColor=c4a5ff\&fontAlignY=42\&animation=fadeIn\&fontAlign=50)" width="100%"/>
 
-  <br/>
+\<br/>
 
-  `crypto` · `blockchain` · `privacy` · `technology`
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=500&lines=somewhere+between+blocks...;lost+in+cold+storage.;the+ledger+never+forgets.;access+is+not+guaranteed](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=400\&size=14\&duration=3000\&pause=1200\&color=A78BFA\&center=true\&vCenter=true\&width=500\&lines=somewhere+between+blocks...;lost+in+cold+storage.;the+ledger+never+forgets.;access+is+not+guaranteed)." />
 
-  <br/>
+\<br/>\<br/>
 
-  <img src="https://img.shields.io/badge/Bitcoin-0D0D0D?style=flat-square&logo=bitcoin&logoColor=8B5CF6" />
-  <img src="https://img.shields.io/badge/Crypto-0D0D0D?style=flat-square&logo=cryptocurrency&logoColor=8B5CF6" />
-  <img src="https://img.shields.io/badge/Privacy-0D0D0D?style=flat-square&logo=proton&logoColor=8B5CF6" />
+`ANONYMOUS`  ·  `BLOCKCHAIN`  ·  `PRIVACY`
 
-</div>
+\<br/>
+
+\<img src="[https://img.shields.io/badge/STATUS-OFFLINE-111111?style=flat-square&labelColor=080808&color=6d4aff](https://img.shields.io/badge/STATUS-OFFLINE-111111?style=flat-square\&labelColor=080808\&color=6d4aff)"/>
+\<img src="[https://img.shields.io/badge/NETWORK-UNKNOWN-111111?style=flat-square&labelColor=080808&color=6d4aff](https://img.shields.io/badge/NETWORK-UNKNOWN-111111?style=flat-square\&labelColor=080808\&color=6d4aff)"/>
+\<img src="[https://img.shields.io/badge/TRACE-FAILED-111111?style=flat-square&labelColor=080808&color=6d4aff](https://img.shields.io/badge/TRACE-FAILED-111111?style=flat-square\&labelColor=080808\&color=6d4aff)"/>
+
+\</div>
 
 ---
 
-### `$ whoami`
+### `01` — THE IDENTITY
 
-```bash
-> name: buriedmybitcoin
-> interests: crypto, blockchain, tech
-> status: somewhere between blocks
-> location: unknown
+```console
+┌──[root@unknown]─[~]
+│
+├─ identity    : buriedmybitcoin
+├─ interests   : crypto / blockchain / security
+├─ environment : digital underground
+├─ location    : undisclosed
+└─ status      : somewhere between blocks
 ```
 
-### `$ interests`
+### `02` — INTERESTS
 
-- ₿ Bitcoin & blockchain
-- 🔐 Privacy and security
-- ⛓️ Crypto infrastructure
-- 💻 Software & development
+\<table>
+\<tr>
+\<td width="50%" align="center">
+
+**₿ BITCOIN**
+
+Blockchain & digital assets
+
+\</td>
+\<td width="50%" align="center">
+
+**⌘ DEVELOPMENT**
+
+Software & experimentation
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" align="center">
+
+**◈ PRIVACY**
+
+Security & anonymity
+
+\</td>
+\<td width="50%" align="center">
+
+**⛓ INFRASTRUCTURE**
+
+Crypto & decentralized systems
+
+\</td> \</tr> \</table>
+
+### `03` — TRANSMISSION
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=4500&pause=1800&color=8B5CF6&center=true&vCenter=true&width=400&lines=not+everything+needs+to+be+found.;some+things+are+better+buried.;end+of+transmission](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=13\&duration=4500\&pause=1800\&color=8B5CF6\&center=true\&vCenter=true\&width=400\&lines=not+everything+needs+to+be+found.;some+things+are+better+buried.;end+of+transmission)." />
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-  <sub>lost somewhere in the blockchain.</sub>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:21133b,100:050505&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:050505,50:21133b,100:050505\&height=2\&section=footer)" width="100%"/>
 
-</div>
+\<sub>₿   lost somewhere in the blockchain.\</sub>
+
+\<br/>
+
+\<sub>© buriedmybitcoin\</sub>
+
+\</div>
